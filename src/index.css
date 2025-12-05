@@ -1,9 +1,8 @@
-/* Question 8 */
+
 body {
-  background-color: #f8f9fa; /* Light gray background */
+  background-color: #f8f9fa; 
 }
 
-/* Custom style for active list item to match screenshot (white text, distinct color) */
 .list-group-item.active {
   background-color:green; 
   border-color: #343a40;
@@ -11,16 +10,15 @@ body {
 }
 
 .list-group-item.active small {
-    color: #adb5bd; /* Lighter gray for scientific name when active */
+    color: #adb5bd; 
 }
 
-/* Smaller font for small tag inside card titles */
 .card-title small {
     font-size: 0.6em;
 }
-
 .d-md-block
 .btn-outline-success{
   color: red;
   border-color: red;
  }
+ 
